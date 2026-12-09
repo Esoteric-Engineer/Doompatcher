@@ -6,6 +6,9 @@ Adds Doctor Doom as a 19th playable character to Marvel Nemesis: Rise of the Imp
 
 Doom has a custom model, uses Johnny Ohm's moveset (but does not replace him), and has his own in-game UI assets.
 
+> [!IMPORTANT]
+> This repo is being kept around for archive purposes and will not be updated or maintained. For all modding going forward, use the [NemesisMods site](https://nemesismods.com).
+
 [![Doompatcher demo video](https://img.youtube.com/vi/W564qL8WLl8/maxresdefault.jpg)](https://youtu.be/W564qL8WLl8)
 
 ## What you need
